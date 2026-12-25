@@ -2,7 +2,7 @@
 
 **Web Design, Local SEO & Technical Engineering for UK Tradesmen and Small Businesses**
 
-Based in Guildford, Surrey (`GU1 4PA`, United Kingdom), **7venfox** builds lightweight, mobile-first websites (95–99/100 mobile PageSpeed) and local SEO systems designed to turn local Google Search and Google Maps visibility into direct enquiries—with zero recurring lead-directory commissions.
+Based in Guildford, Surrey (`GU1 4PA`, United Kingdom), **7venfox** builds lightweight, mobile-first websites (95–99/100 mobile PageSpeed) and local SEO systems designed to turn local Google Search and Google Maps visibility into direct enquiries with zero recurring lead-directory commissions.
 
 ## Core Pages & Trade Hubs
 
